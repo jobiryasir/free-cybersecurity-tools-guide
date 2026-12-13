@@ -31,7 +31,6 @@
   - [VirusTotal](#31-virustotal--multi-engine-malware--url-analysis)
   - [Have I Been Pwned](#32-have-i-been-pwned--credential-breach-intelligence)
 - [Safe Practice Roadmap & Home Lab Setup](#-safe-practice-roadmap--home-lab-setup)
-- [Detailed Module Notes](#-detailed-module-notes)
 - [Contributing & License](#-contributing--license)
 
 ---
@@ -209,7 +208,6 @@ Follow this progressive sequence to build practical skills safely and legally:
    - Deploy **Kali Linux** alongside an intentionally vulnerable practice target (such as *OWASP Juice Shop* or *Metasploitable*) on a **Host-Only / Internal Virtual Network** so no test traffic ever leaves your physical machine.
 
 ---
-
 
 ## 🤝 Contributing & License
 
